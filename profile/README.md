@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Enterprise AI: A JSON Schema Makes LLM Extraction Parseable, Not Correct - 60 Invoice E-mails, Measured](https://blogs.lamplitlabs.com/posts/enterprise-ai-json-schema-extraction-parseable-not-correct-measured/)
+- [Rust HashMap Hashers vs HashDoS: FxHash, foldhash, aHash and SipHash, Measured](https://blogs.lamplitlabs.com/posts/rust-hashmap-hasher-hashdos-fxhash-measured/)
+- [AI SDLC: Temperature 0 Is Not a Golden File - 24 LLM Answers Across 10 Server Changes, Measured](https://blogs.lamplitlabs.com/posts/ai-sdlc-temperature-zero-golden-output-tests-measured/)
 - [Go Generics and GC Shapes: When a Generic Call Costs 3.5x, Measured](https://blogs.lamplitlabs.com/posts/go-generics-gc-shape-stenciling-performance-measured/)
 - [AI-Native SDLC, Measured: 48 Agent Pull Requests on This Blog, Replayed Through Its Own Gates](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-agent-prs-measured/)
-- [False Sharing in Go on Apple Silicon: Cache-Line Padding, Measured](https://blogs.lamplitlabs.com/posts/go-false-sharing-cache-line-padding-measured/)
-- [Rust stdout Is Line-Buffered: println! vs BufWriter, Measured](https://blogs.lamplitlabs.com/posts/rust-stdout-line-buffered-bufwriter-measured/)
-- [AI Security: A Shared Prompt Cache Leaks Other Tenants&#39; Prompts - Measured on llama.cpp](https://blogs.lamplitlabs.com/posts/ai-security-shared-prompt-cache-tenant-leaks-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
