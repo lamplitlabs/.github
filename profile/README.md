@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Fine-Tuning SmolLM2-135M for Invoice Extraction vs a JSON Schema Alone - 60 E-mails, Measured](https://blogs.lamplitlabs.com/posts/fine-tuning-smollm2-invoice-extraction-vs-schema-only-measured/)
 - [AI Security: Your Agent&#39;s fetch_url Tool Is an SSRF - Five Guards Measured](https://blogs.lamplitlabs.com/posts/ai-security-agent-fetch-url-ssrf-guards-measured/)
 - [AI SDLC: How Much CI Output Does a Fix Agent Need? 80 Measured Runs on Red Go PRs](https://blogs.lamplitlabs.com/posts/ai-sdlc-ci-feedback-fix-agent-measured/)
 - [Enterprise AI: A JSON Schema Makes LLM Extraction Parseable, Not Correct - 60 Invoice E-mails, Measured](https://blogs.lamplitlabs.com/posts/enterprise-ai-json-schema-extraction-parseable-not-correct-measured/)
 - [Rust HashMap Hashers vs HashDoS: FxHash, foldhash, aHash and SipHash, Measured](https://blogs.lamplitlabs.com/posts/rust-hashmap-hasher-hashdos-fxhash-measured/)
-- [AI SDLC: Temperature 0 Is Not a Golden File - 24 LLM Answers Across 10 Server Changes, Measured](https://blogs.lamplitlabs.com/posts/ai-sdlc-temperature-zero-golden-output-tests-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
