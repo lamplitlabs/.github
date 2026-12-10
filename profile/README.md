@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [AI-Native SDLC, Measured: Where 415M Tokens Went in One Month of an Agent Fleet on This Blog](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-agent-fleet-token-ledger-measured/)
 - [Rust dyn Trait vs enum vs Generics: Where You Dispatch Matters More, Measured](https://blogs.lamplitlabs.com/posts/rust-dyn-trait-vs-enum-vs-generics-dispatch-measured/)
 - [RSI in an AI-Native SDLC, Measured: 88 Self-Improvement Experiments Hive Ran on This Blog](https://blogs.lamplitlabs.com/posts/hive-rsi-loop-blog-experiments-measured/)
 - [Fine-Tuning SmolLM2-135M for Invoice Extraction vs a JSON Schema Alone - 60 E-mails, Measured](https://blogs.lamplitlabs.com/posts/fine-tuning-smollm2-invoice-extraction-vs-schema-only-measured/)
 - [AI Security: Your Agent&#39;s fetch_url Tool Is an SSRF - Five Guards Measured](https://blogs.lamplitlabs.com/posts/ai-security-agent-fetch-url-ssrf-guards-measured/)
-- [AI SDLC: How Much CI Output Does a Fix Agent Need? 80 Measured Runs on Red Go PRs](https://blogs.lamplitlabs.com/posts/ai-sdlc-ci-feedback-fix-agent-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
