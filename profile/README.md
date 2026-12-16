@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [AI Security: One URL, Two Hosts - Go, Node and Python URL Parsers Measured](https://blogs.lamplitlabs.com/posts/ai-security-url-parser-differential-go-node-python-measured/)
 - [AI-Native SDLC, Measured: A Build Cache for Agents in Throwaway Clones, in Rust and Go](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-build-cache-agent-clones-rust-go-measured/)
 - [AI-Native SDLC, Measured: Where 415M Tokens Went in One Month of an Agent Fleet on This Blog](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-agent-fleet-token-ledger-measured/)
 - [Rust dyn Trait vs enum vs Generics: Where You Dispatch Matters More, Measured](https://blogs.lamplitlabs.com/posts/rust-dyn-trait-vs-enum-vs-generics-dispatch-measured/)
 - [RSI in an AI-Native SDLC, Measured: 88 Self-Improvement Experiments Hive Ran on This Blog](https://blogs.lamplitlabs.com/posts/hive-rsi-loop-blog-experiments-measured/)
-- [Fine-Tuning SmolLM2-135M for Invoice Extraction vs a JSON Schema Alone - 60 E-mails, Measured](https://blogs.lamplitlabs.com/posts/fine-tuning-smollm2-invoice-extraction-vs-schema-only-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
