@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Speculative Decoding Without a Draft Model: llama.cpp n-gram Lookup on Agent Code Edits, Measured](https://blogs.lamplitlabs.com/posts/ngram-speculative-decoding-agent-code-edits-llama-cpp-measured/)
+- [Go 1.27 Moved encoding/json onto v2: 21 Behaviour Differences and the Speed, Measured](https://blogs.lamplitlabs.com/posts/go-1-27-encoding-json-v2-engine-migration-measured/)
+- [AI Security: The Fetched Page That Opened Its Own Chat Turn - Tool-Output Role Tokens Measured](https://blogs.lamplitlabs.com/posts/ai-security-tool-output-chat-template-tokens-measured/)
 - [AI Security: One URL, Two Hosts - Go, Node and Python URL Parsers Measured](https://blogs.lamplitlabs.com/posts/ai-security-url-parser-differential-go-node-python-measured/)
 - [AI-Native SDLC, Measured: A Build Cache for Agents in Throwaway Clones, in Rust and Go](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-build-cache-agent-clones-rust-go-measured/)
-- [AI-Native SDLC, Measured: Where 415M Tokens Went in One Month of an Agent Fleet on This Blog](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-agent-fleet-token-ledger-measured/)
-- [Rust dyn Trait vs enum vs Generics: Where You Dispatch Matters More, Measured](https://blogs.lamplitlabs.com/posts/rust-dyn-trait-vs-enum-vs-generics-dispatch-measured/)
-- [RSI in an AI-Native SDLC, Measured: 88 Self-Improvement Experiments Hive Ran on This Blog](https://blogs.lamplitlabs.com/posts/hive-rsi-loop-blog-experiments-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
