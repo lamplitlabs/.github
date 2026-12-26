@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [AI-Native SDLC, Measured: How Many Runs Before an Automated Loop Believes a Speedup?](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-benchmark-noise-rsi-loop-measured/)
 - [AI-Native SDLC, Measured: Which Git Clone Should an Agent Job Get? Seven Strategies on Two Repos](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-git-clone-strategies-agent-jobs-measured/)
 - [Speculative Decoding Without a Draft Model: llama.cpp n-gram Lookup on Agent Code Edits, Measured](https://blogs.lamplitlabs.com/posts/ngram-speculative-decoding-agent-code-edits-llama-cpp-measured/)
 - [Go 1.27 Moved encoding/json onto v2: 21 Behaviour Differences and the Speed, Measured](https://blogs.lamplitlabs.com/posts/go-1-27-encoding-json-v2-engine-migration-measured/)
 - [AI Security: The Fetched Page That Opened Its Own Chat Turn - Tool-Output Role Tokens Measured](https://blogs.lamplitlabs.com/posts/ai-security-tool-output-chat-template-tokens-measured/)
-- [AI Security: One URL, Two Hosts - Go, Node and Python URL Parsers Measured](https://blogs.lamplitlabs.com/posts/ai-security-url-parser-differential-go-node-python-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
