@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Go 1.27&#39;s Goroutine Leak Profile as a Test Gate: What It Catches and Misses](https://blogs.lamplitlabs.com/posts/go-1-27-goroutine-leak-profile-test-gate-measured/)
+- [AI-Native SDLC, Hands-On: Find the Merge That Broke Main When the Test Is Flaky](https://blogs.lamplitlabs.com/posts/git-bisect-flaky-test-find-breaking-merge-measured/)
 - [AI-Native SDLC, Hands-On: A Command Timeout That Leaves Nothing Running](https://blogs.lamplitlabs.com/posts/command-timeout-leftover-processes-coding-agents-measured/)
 - [AI-Native SDLC, Hands-On: A Job Queue for Coding Agents in One SQLite File](https://blogs.lamplitlabs.com/posts/agent-job-queue-sqlite-leases-fencing-measured/)
 - [Ruby YJIT on a Jekyll Build, Measured](https://blogs.lamplitlabs.com/posts/ruby-yjit-jekyll-build-ci-measured/)
-- [AI-Native SDLC, Measured: How Many Runs Before an Automated Loop Believes a Speedup?](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-benchmark-noise-rsi-loop-measured/)
-- [AI-Native SDLC, Measured: Which Git Clone Should an Agent Job Get? Seven Strategies on Two Repos](https://blogs.lamplitlabs.com/posts/ai-native-sdlc-git-clone-strategies-agent-jobs-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
