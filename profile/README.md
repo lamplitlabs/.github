@@ -98,11 +98,11 @@ From medical exam prep for doctors in Germany to citizenship test tools, career 
 ## 📝 Latest from the Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [AI-Native SDLC, Hands-On: The File Changed After Your Agent Read It](https://blogs.lamplitlabs.com/posts/stale-file-edits-coding-agents-measured/)
+- [Fine-Tuning: Should the Prompt Count in the Loss? Measured at Five Learning Rates](https://blogs.lamplitlabs.com/posts/fine-tuning-loss-on-prompt-or-answer-only-measured/)
 - [Go 1.27&#39;s Goroutine Leak Profile as a Test Gate: What It Catches and Misses](https://blogs.lamplitlabs.com/posts/go-1-27-goroutine-leak-profile-test-gate-measured/)
 - [AI-Native SDLC, Hands-On: Find the Merge That Broke Main When the Test Is Flaky](https://blogs.lamplitlabs.com/posts/git-bisect-flaky-test-find-breaking-merge-measured/)
 - [AI-Native SDLC, Hands-On: A Command Timeout That Leaves Nothing Running](https://blogs.lamplitlabs.com/posts/command-timeout-leftover-processes-coding-agents-measured/)
-- [AI-Native SDLC, Hands-On: A Job Queue for Coding Agents in One SQLite File](https://blogs.lamplitlabs.com/posts/agent-job-queue-sqlite-leases-fencing-measured/)
-- [Ruby YJIT on a Jekyll Build, Measured](https://blogs.lamplitlabs.com/posts/ruby-yjit-jekyll-build-ci-measured/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
